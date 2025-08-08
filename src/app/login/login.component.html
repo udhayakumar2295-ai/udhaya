@@ -1,0 +1,15 @@
+<p>login works!</p>
+
+
+<p>login works!</p>
+<button (click)="toggleLogin()">
+  {{ isLoggedIn ? 'Logout' : 'Login' }}
+</button>
+<div *ngIf="isLoggedIn">
+  <h2>Welcome back!</h2>
+  <div class="profile-card">
+    <p><strong>Name:</strong> uk</p>
+    <p><strong>Age:</strong> 20</p>
+    <p><strong>Designation:</strong> angular</p>
+  </div>
+</div>

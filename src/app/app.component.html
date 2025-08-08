@@ -1,0 +1,88 @@
+<p>ggggggffff</p>
+
+<!-- <app-product></app-product>
+
+<app-cart></app-cart>
+
+<app-login></app-login> -->
+
+
+
+<!-- <div class="container">
+  <h2>Registration Form</h2>
+
+  <form #form="ngForm" (ngSubmit)="onSubmit(form)">
+
+
+    <div>
+      <label>Name:</label>
+      <input name="name" [(ngModel)]="formData.name" required #name="ngModel" />
+      <div *ngIf="name.invalid && name.touched" class="error">
+        Name is required.
+      </div>
+    </div>
+
+
+    <div>
+      <label>Email:</label>
+      <input name="email" [(ngModel)]="formData.email" required email #email="ngModel" />
+      <div *ngIf="email.invalid && email.touched" class="error">
+        <div *ngIf="email.errors?.['required']">Email is required.</div>
+        <div *ngIf="email.errors?.['email']">Invalid email format.</div>
+      </div>
+    </div>
+
+    
+    <div>
+      <label>Age:</label>
+      <input type="number" name="age" [(ngModel)]="formData.age" required min="18" #age="ngModel" />
+      <div *ngIf="age.invalid && age.touched" class="error">
+        <div *ngIf="age.errors?.['required']">Age is required.</div>
+        <div *ngIf="age.errors?.['min']">Minimum age is 18.</div>
+      </div>
+    </div>
+
+    
+    <div>
+      <label>Gender:</label>
+      <label><input type="radio" name="gender" [(ngModel)]="formData.gender" value="Male" required #gender="ngModel" /> Male</label>
+      <label><input type="radio" name="gender" [(ngModel)]="formData.gender" value="Female" /> Female</label>
+      <div *ngIf="gender.invalid && gender.touched" class="error">
+        Gender is required.
+      </div>
+    </div>
+
+
+    <div>
+      <label>Course:</label>
+      <select name="course" [(ngModel)]="formData.course" required #course="ngModel">
+        <option value="" disabled selected>Select a course</option>
+        <option value="Angular">Angular</option>
+        <option value="React">React</option>
+        <option value="Vue">Vue</option>
+      </select>
+      <div *ngIf="course.invalid && course.touched" class="error">
+        Course selection is required.
+      </div>
+    </div>
+
+    <div>
+      <label>
+        <input type="checkbox" name="agreement" [(ngModel)]="formData.agreement" required #agreement="ngModel" />
+        I agree to the terms
+      </label>
+      <div *ngIf="agreement.invalid && agreement.touched" class="error">
+        You must agree before submitting.
+      </div>
+    </div>
+
+    
+    <button type="submit" [disabled]="form.invalid">Submit</button>
+  </form>
+
+
+  <div *ngIf="submitted" class="success">
+    <h3>Form submitted successfully!</h3>
+    <pre>{{ formData | json }}</pre>
+  </div>
+</div> -->
